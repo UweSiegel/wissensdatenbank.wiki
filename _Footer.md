@@ -1,1 +1,1 @@
-Die letzte Änderung bei Uwe Siegel
+Die letzte Änderung by Uwe Siegel
